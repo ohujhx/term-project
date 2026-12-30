@@ -44,7 +44,8 @@ python main.py
 
 ## (3) 執行成果展示
 
-*(請在此處貼上你執行程式後的終端機截圖與生成的 `experiment_result.png` 圖表)*
+*<img width="777" height="636" alt="image" src="https://github.com/user-attachments/assets/806842ae-6155-431a-9c01-b5319b96a55f" />
+*
 
 - **終端機互動篩選與模型評估輸出**：
   - 系統自動偵測出離群數據並提示使用者選擇處理方式。
