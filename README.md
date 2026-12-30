@@ -45,6 +45,7 @@ python main.py
 ## (3) 執行成果展示
 
 *<img width="777" height="636" alt="image" src="https://github.com/user-attachments/assets/806842ae-6155-431a-9c01-b5319b96a55f" />
+<img width="507" height="337" alt="image" src="https://github.com/user-attachments/assets/8d436da1-4665-41b1-9014-b16bdcba21f7" />
 *
 
 - **終端機互動篩選與模型評估輸出**：
