@@ -31,13 +31,13 @@
    ```
 2. 安裝所需套件：
    ```bash
-   pip install -r requirements.txt
+   pip install -r requirement.txt
    ```
 
 ### 執行方式
 直接執行主程式（內建模擬實驗數據測試流程，亦可替換為實際實驗檔案）：
 ```bash
-python main.py
+python "term project".py
 ```
 
 ---
