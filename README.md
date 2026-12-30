@@ -46,7 +46,8 @@ python "term project".py
 
 *<img width="520" height="345" alt="image" src="https://github.com/user-attachments/assets/f9c9f125-b3a0-48dc-b895-aab2b08aa212" />
 
-<img width="725" height="636" alt="image" src="https://github.com/user-attachments/assets/14e4695d-1fff-438a-a72f-0e05f656d2c8" />*
+<img width="725" height="636" alt="image" src="https://github.com/user-attachments/assets/14e4695d-1fff-438a-a72f-0e05f656d2c8" />
+*
 
 - **終端機互動篩選與模型評估輸出**：
   - 系統自動偵測出離群數據並提示使用者選擇處理方式。
