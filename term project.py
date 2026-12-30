@@ -240,7 +240,7 @@ if __name__ == "__main__":
     x_demo = np.linspace(0, 5, 20)
     y_true = 10.0 * np.exp(-0.6 * x_demo) + 1.5
     y_demo = y_true + np.random.normal(0, 0.25, size=len(x_demo))
-    y_demo[12] = 9.8  # 刻意加入一筆異常值測試偵測功能
+    y_demo[12] = 18.5  # 刻意加入一筆異常值測試偵測功能
     y_err_demo = np.full_like(y_demo, 0.25)
 
     df_demo = pd.DataFrame({"Time_s": x_demo, "Voltage_V": y_demo, "Error_V": y_err_demo})
